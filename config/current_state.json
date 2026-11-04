@@ -1,5 +1,5 @@
 {
-  "verified_at_utc": "2026-10-30T04:10:28.510220+00:00",
+  "verified_at_utc": "2026-11-04T02:46:49.779795+00:00",
   "sheet_title": "港股投研_2026-10-29",
   "data_date": "2026-10-29",
   "company_count": 292,
@@ -14,5 +14,26 @@
   "market_cap_unit": "亿港元",
   "forecast_company_count": 271,
   "sheet_url": "https://my.feishu.cn/wiki/DQvWwTlZoiq5FwkLIm0ccRbhnxh?sheet=u5nSmy",
-  "snapshot_scope": "API values verified; no refresh of market/financial source data"
+  "snapshot_scope": "API values verified; no refresh of market/financial source data",
+  "quarterly_estimates": {
+    "model_run_date": "2026-11-04",
+    "source_snapshot_date": "2026-10-29",
+    "estimated_company_count": 48,
+    "estimated_cells": 458,
+    "estimated_2026_q3": 30,
+    "estimated_2026_q4": 48,
+    "estimated_2027_2028": 380,
+    "companies_without_new_estimates": 244,
+    "company_notes_verified": 292,
+    "annual_sum_checks": 95,
+    "value_readback_verified": true,
+    "red_style_api_applied": true,
+    "history_years": [
+      2024,
+      2025
+    ],
+    "max_seasonal_share_change_percentage_points": 18,
+    "unit": "亿元人民币",
+    "limitation": "Model estimates, not broker quarterly consensus; historical and forecast profit definitions not independently reconciled to announcements."
+  }
 }

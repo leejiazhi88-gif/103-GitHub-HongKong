@@ -34,7 +34,7 @@ def request(method, path, token=None, body=None):
     if token:
         cfg.append('header = ' + json.dumps('Authorization: Bearer ' + token))
     if body is not None:
-        cfg.append('data = ' + json.dumps(json.dumps(body, ensure_ascii=False)))
+        cfg.append('data = ' + json.dumps(json.dumps(body, ensure_ascii=False), ensure_ascii=False))
     proc = subprocess.run(['curl', '--config', '-'], input='\n'.join(cfg),
                           text=True, capture_output=True)
     if proc.returncode:

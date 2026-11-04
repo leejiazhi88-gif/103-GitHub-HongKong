@@ -11,6 +11,8 @@
 !/config/current_state.json
 !/scripts/
 !/scripts/*.py
+!/tests/
+!/tests/*.py
 .env
 __pycache__/
 *.pyc
